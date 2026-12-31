@@ -6,7 +6,7 @@
 | Resta | `<opsub,->` | `-` | | |
 | Igualdad | `<opeq,->` | `==` | | |
 | No | `<not,->` | `!` | | |
-| Asignación o lógico | `<logor,->` | `\|=` | | |
+| O lógico | `<logor,->` | `\|=` | | |
 | Asignación | `<assig,->` | `=` | | |
 | **Símbolos de Agrupación** | | | | |
 | Paréntesis abierto | `<parenopen,->` | `(` | | |

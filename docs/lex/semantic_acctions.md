@@ -235,7 +235,7 @@ Leer()
 Gen_T(assig, -)
 ```
 
-### Operador lógico '|='
+### Operador lógico '||'
 
 **0 : 10**
 
